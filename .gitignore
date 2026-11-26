@@ -1,0 +1,25 @@
+# Dependencies & Local Tooling
+node_modules/
+package-lock.json
+
+# Nested Repositories (MUST remain excluded)
+Atef asklany portflio/
+
+# Unapproved Admin & Internal Files
+admin.html
+
+# Raw Production Media & Duplicate Source Assets (unreferenced by website)
+Nexbridgevideo-productionassets/
+15838350-35ab-4db6-8852-0dd2177cd8c3.webp
+NexBridge Business newLogo.webp
+assets/solvexa_logo.png
+assets/storyboard_final_12/
+
+# Environment, Secrets & Logs
+.env
+.env.*
+*.log
+*.bak
+*.tmp
+.DS_Store
+Thumbs.db
